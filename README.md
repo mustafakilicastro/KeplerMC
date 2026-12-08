@@ -18,12 +18,19 @@
 python3 -m venv venv
 source venv/bin/activate
 pip install numpy matplotlib PyQt5 emcee corner
+```
 
+## Usage
 
+```bash
+python3 keplermc.py
+```
 
+1. Enter a **System Name** (e.g., `HD 172167`) and load separate **RV1** and **RV2** ASCII files (`Time  RV` or `Time  RV  Error`).
+2. Enter initial guesses, check **Free** for the parameters to be sampled in MCMC, and adjust prior bounds via **Edit Parameter Bounds**.
+3. Click **Plot Model Curve** to verify the initial orbit, then click **Run MCMC** to sample the posterior distribution.
+4. Review posterior intervals in **Corner Plot**, **Parameter Chains**, and **Results**, or export directly to **JKTABSDIM**.
 
-# Acknowledgments:
-    Developed within the scope of observational and computational studies in
-    stellar astrophysics. Sincere thanks to our professors and academic advisors
-    for imparting the theoretical and observational foundations of spectroscopic
-    binary systems and providing continuous methodological guidance.
+## Acknowledgments
+
+This tool was developed within the scope of observational and computational studies in stellar astrophysics. I am sincerely grateful to my professors and academic advisors for imparting the theoretical and observational foundations of spectroscopic binary systems, sharing their methodological expertise in orbital modeling, and providing continuous guidance and support throughout the development of this software.
